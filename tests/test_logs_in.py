@@ -1,7 +1,7 @@
 from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-from data import *
-from locators import *
+from ..data import *
+from ..locators import *
 
 
 class TestLogInByLogInButton:
