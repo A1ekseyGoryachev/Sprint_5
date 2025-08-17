@@ -1,9 +1,9 @@
 import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
-from curl import *
-from data import RightCredentials
-from locators import *
+from ..curl import *
+from ..data import RightCredentials
+from ..locators import *
 
 
 # Фикстура для запуска браузера и закрытия окна браузера после выполнения теста

@@ -30,5 +30,5 @@ class TestCheckingCreationWithWrongCredentials:
         driver.find_element(*Locators.EMAIL_INPUT).send_keys(WrongCredentials.email)
         driver.find_element(*Locators.PASSWORD_INPUT).send_keys(WrongCredentials.password)
         driver.find_element(*Locators.REGISTER_BUTTON).click()
-        reg_text = WebDriverWait(driver, 10).until(EC.visibility_of_all_elements_located(Locators.INVALID_PASSWORD_POPUP)).text
+        reg_text = WebDriverWait(driver, 10).until(EC.visibility_of_element_located(Locators.INVALID_PASSWORD_POPUP)).text
         assert reg_text == 'Некорректный пароль'

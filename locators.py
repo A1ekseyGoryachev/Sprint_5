@@ -4,7 +4,7 @@ from selenium.webdriver.common.by import By
 class Locators:
     # Локаторы для регистрации
     LOG_IN_BUTTON = (By.XPATH, "//button[contains(text(), 'Войти в аккаунт')]") # Кнопка "Войти в аккаунт" на главной странице
-    RET_TITLE = (By.LINK_TEXT, "Зарегистрироваться") # Надпись "Зарегистрироваться на странице входа в аккаунт
+    REG_TITLE = (By.LINK_TEXT, "Зарегистрироваться") # Надпись "Зарегистрироваться на странице входа в аккаунт
     NAME_INPUT = (By.XPATH, "//div[label[contains(text(), 'Имя')]]//input") # Поле для ввода имени при регистрации
     EMAIL_INPUT = (By.XPATH, "//div[label[contains(text(), 'Email')]]//input") # Поле для ввода email при регистрации
     PASSWORD_INPUT = (By.XPATH, "//div[label[contains(text(), 'Пароль')]]//input") # Поле для ввода пароля при регистрации
@@ -30,4 +30,4 @@ class LocatorsForLogIn:
     LOG_OUT_BUTTON = (By.XPATH, "//button[contains(text(), 'Выход')]") # Кнопка "Выход"
     ROLLS_BUTTON = (By.XPATH, "//span[contains(text(), 'Булки')]") # Надпись для перехода в раздел "Булки"
     SAUCES_BUTTON = (By.XPATH, "//span[contains(text(), 'Соусы')]") # Надпись для перехода в раздел "Соусы"
-    TOPPINGS_BUTTON = (By.XPATH, "//span[contains(text(), 'Начинки')]") # Надпись для перехода в раздел "Начинки"
+    TOPPING_BUTTON = (By.XPATH, "//span[contains(text(), 'Начинки')]") # Надпись для перехода в раздел "Начинки"

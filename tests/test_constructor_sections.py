@@ -25,7 +25,7 @@ class TestConstructorSwitchToSaucesSection:
 class TestConstructorSwitchToToppingsSection:
 
     def test_success_switch_to_toppings_section(self, driver, login):
-        WebDriverWait(driver, 10).until(EC.text_to_be_present_in_element(LocatorsForLogIn.TOPPINGS_BUTTON, "Начинки"))
+        WebDriverWait(driver, 10).until(EC.text_to_be_present_in_element(LocatorsForLogIn.TOPPING_BUTTON, "Начинки"))
         driver.find_element(*LocatorsForLogIn.TOPPING_BUTTON).click()
-        active_tab = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'tab_type_current')]/span[contains(test(), 'Начинки')]")))
+        active_tab = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.XPATH, "//div[contains(@class, 'tab_type_current')]/span[contains(text(), 'Начинки')]")))
         assert active_tab.is_displayed()
