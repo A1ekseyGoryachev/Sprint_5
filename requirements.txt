@@ -1,0 +1,6 @@
+selenium~=4.35.0
+pytest~=8.4.1
+webdriver_manager
+faker~=37.5.3
+allure-pytest
+requests~=2.32.3
